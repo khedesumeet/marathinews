@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>खबऱ्या — ताज्या बातम्या</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f6efe1;
+    --ink:#1f1a14;
+    --rust:#b5482f;
+    --gold:#c89b3c;
+    --line:#d8cbab;
+    --muted:#6b6052;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Noto Sans Devanagari',sans-serif;
+    line-height:1.7;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px;}
+
+  /* ===== Logo / Header ===== */
+  header{
+    border-bottom:4px solid var(--ink);
+    padding:30px 0 18px;
+    text-align:center;
+  }
+  .logo{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+  }
+  .logo-mark{width:50px;height:50px;flex:none;}
+  .logo-text{
+    font-family:'Tiro Devanagari Marathi',serif;
+    font-size:42px;
+    font-weight:700;
+    color:var(--ink);
+    line-height:1;
+  }
+  .logo-text span{color:var(--rust);}
+  .tagline{
+    margin-top:6px;
+    font-size:13px;
+    color:var(--muted);
+    letter-spacing:2px;
+  }
+
+  /* ===== News list ===== */
+  main{padding:34px 0;}
+  article{
+    border-top:3px solid var(--gold);
+    padding:20px 0 26px;
+  }
+  article h2{
+    font-family:'Tiro Devanagari Marathi',serif;
+    font-size:23px;
+    line-height:1.35;
+    margin-bottom:10px;
+  }
+  article p{
+    font-size:15.5px;
+    color:#3c3327;
+  }
+  article .meta{
+    margin-top:10px;
+    font-size:12.5px;
+    color:var(--muted);
+  }
+
+  footer{
+    border-top:4px solid var(--ink);
+    padding:20px 0;
+    text-align:center;
+    font-size:13px;
+    color:var(--muted);
+  }
+
+  @media (max-width:520px){
+    .logo-text{font-size:32px;}
+    article h2{font-size:20px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="logo">
+    <svg class="logo-mark" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="30" cy="30" r="28" fill="#1f1a14"/>
+      <circle cx="30" cy="30" r="28" fill="none" stroke="#c89b3c" stroke-width="2"/>
+      <text x="30" y="40" text-anchor="middle" font-family="'Tiro Devanagari Marathi', serif" font-size="30" fill="#f6efe1" font-weight="700">ख</text>
+    </svg>
+    <div class="logo-text">खब<span>ऱ्या</span></div>
+  </div>
+  <div class="tagline">सत्य. स्पष्ट. सर्वांसाठी.</div>
+</header>
+
+<main class="wrap">
+
+  <article>
+    <h2>गावातील विहिरीत सापडले दोनशे वर्षे जुने तांब्याचे नाणे, इतिहास संशोधकांची धाव</h2>
+    <p>
+      कोकणातील एका छोट्या गावात विहीर साफ करताना मजुरांना जुन्या काळातील तांब्याची नाणी
+      सापडली. ही नाणी सुमारे दोनशे वर्षे जुनी असल्याचा प्राथमिक अंदाज पुरातत्व विभागाने
+      व्यक्त केला आहे. नाण्यांवरील कोरीव लिपीचा अभ्यास सध्या सुरू असून, गावात याबाबत
+      मोठी उत्सुकता निर्माण झाली आहे.
+    </p>
+    <div class="meta">आज, सकाळी ९:४५</div>
+  </article>
+
+  <article>
+    <h2>शेतकऱ्याच्या शेतात उगवला तब्बल नऊ किलो वजनाचा भोपळा</h2>
+    <p>
+      विदर्भातील एका शेतकऱ्याच्या शेतात नैसर्गिकरित्या उगवलेल्या भोपळ्याचे वजन तब्बल नऊ
+      किलोपर्यंत पोहोचले असून, हा भोपळा पाहण्यासाठी परिसरातील नागरिकांची गर्दी होत आहे.
+      विशेष खत किंवा औषध न वापरता हे पीक आल्याचे शेतकऱ्याने सांगितले.
+    </p>
+    <div class="meta">आज, सकाळी ८:३०</div>
+  </article>
+
+  <article>
+    <h2>मुंबईत रस्त्यावरील कुत्र्याने वाचवले बुडणाऱ्या मुलाचे प्राण</h2>
+    <p>
+      मुंबईतील एका तलावाजवळ खेळताना पाण्यात पडलेल्या लहान मुलाला परिसरातील भटक्या कुत्र्याने
+      भुंकून लोकांचे लक्ष वेधले, त्यामुळे वेळेत मदत पोहोचून मुलाचे प्राण वाचले. या घटनेचा
+      व्हिडिओ सोशल मीडियावर मोठ्या प्रमाणात पाहिला जात आहे.
+    </p>
+    <div class="meta">काल, सायं. ५:१५</div>
+  </article>
+
+  <article>
+    <h2>आजोबा-नातवाने मिळून बनवली सायकलवर चालणारी पाणी शुद्धीकरण यंत्रणा</h2>
+    <p>
+      सांगली जिल्ह्यातील एका गावात आजोबा आणि नातवाने मिळून जुन्या सायकलच्या साहाय्याने
+      चालणारी साधी पाणी शुद्धीकरण यंत्रणा तयार केली आहे. वीजेविना चालणाऱ्या या यंत्रणेमुळे
+      परिसरातील ग्रामस्थांना मोठा फायदा होत असून, अनेक शाळांनी याची दखल घेतली आहे.
+    </p>
+    <div class="meta">काल, दुपारी १:००</div>
+  </article>
+
+</main>
+
+<footer>
+  © २०२६ खबऱ्या. सर्व हक्क राखीव.
+</footer>
+
+</body>
+</html>
